@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-essentials-mask-rust-offline"
+version = "1.1.0"
+description = "Offline Rust implementations of the ComfyUI Essentials mask flip and blur nodes. Linux x86_64."
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-essentials-mask-rust-offline"
+Upstream = "https://github.com/cubiq/ComfyUI_essentials"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Essentials Mask Tools (Rust Offline)"
